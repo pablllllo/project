@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jornal EP</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+
+<body>
+
+  <header class="cabecalho-site">
+    <div class="marca">
+      <div class="logo">
+        <strong>Jornal</strong>
+        <span class="marca-logo">EP</span>
+      </div>
+      <button class="botao-menu" aria-controls="side-bar" aria-expanded="false" aria-label="Abrir menu">☰ Menu</button>
+    </div>
+  </header>
+
+<div class="overlay"></div>
+
+  <aside id="side-bar" class="barra-lateral" hidden>
+    <div class="barra-lateral-topo">
+      <div class="logo-barra-lateral">Jornal EP</div>
+      <button class="fechar-menu" aria-label="Fechar menu">✕</button>
+    </div>
+
+    <nav aria-label="menu-principal">
+      <ul class="menu">
+        <li class="item-menu politica">
+          <span>Política</span>
+          <ul class="submenu">
+            <li><a href="#">Eleições</a></li>
+            <li><a href="#">Governo</a></li>
+            <li><a href="#">Legislação</a></li>
+          </ul>
+        </li>
+
+        <li class="item-menu esportes">
+          <span>Esportes</span>
+          <ul class="submenu">
+            <li><a href="#">Futebol</a></li>
+            <li><a href="#">Basquete</a></li>
+          </ul>
+        </li>
+
+        <li class="item-menu cultura">
+          <span>Cultura</span>
+          <ul class="submenu">
+            <li><a href="#">Música</a></li>
+            <li><a href="#">Cinema</a></li>
+          </ul>
+        </li>
+
+        <li class="item-menu economia">
+          <span>Economia</span>
+          <ul class="submenu">
+            <li><a href="#">Mercado</a></li>
+            <li><a href="#">Finanças</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="barra-lateral-rodape">
+      <p>Siga-nos</p>
+      <div class="links-sociais">
+        <a href="#">Instagram</a>
+        <a href="#">Twitter</a>
+      </div>
+    </div>
+  </aside>
+
+  <div class="sobreposicao" hidden></div>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-principal" id="hero-principal">
+        <span class="etiqueta" id="hero-etiqueta">Carregando...</span>
+        <h2 id="hero-titulo">Buscando notícia em destaque...</h2>
+        <div class="hero-meta">
+          <span class="autor">Jornal EP</span>
+          <span class="tempo" id="hero-tempo"></span>
+        </div>
+        <a class="hero-link" id="hero-link" href="#" target="_blank">Leia a matéria completa →</a>
+      </div>
+
+      <div class="hero-lateral" id="hero-lateral">
+        <div class="hero-item skeleton">
+          <div class="skel-tag"></div>
+          <div class="skel-text"></div>
+          <div class="skel-sub"></div>
+        </div>
+        <div class="hero-item skeleton">
+          <div class="skel-tag"></div>
+          <div class="skel-text"></div>
+          <div class="skel-sub"></div>
+        </div>
+        <div class="hero-item skeleton">
+          <div class="skel-tag"></div>
+          <div class="skel-text"></div>
+          <div class="skel-sub"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ÚLTIMAS NOTÍCIAS -->
+    <section class="visualizacao-artigos" aria-labelledby="ultimas">
+
+      <h2 id="ultimas">
+        Últimas Notícias
+      </h2>
+
+      <div class="cartoes" id="cartoes-noticias"></div>
+
+    </section>
+
+    <!-- TECNOLOGIA BRASILEIRA -->
+    <section class="visualizacao-artigos" aria-labelledby="noticias-tecnologia">
+
+      <h2 id="noticias-tecnologia">
+        Tecnologia Brasileira
+      </h2>
+
+      <div class="cartoes" id="cartoes-tecnologia"></div>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
